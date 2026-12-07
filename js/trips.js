@@ -8,7 +8,6 @@ function loadTrips() {
     var today = new Date().toISOString().split('T')[0];
 
     var trips = allTrips.filter(function(t) {
-        if (t.username !== window.currentUser) return false;
         if (!t.title.toLowerCase().includes(search)) return false;
         if (filter === 'upcoming' && t.end_date < today) return false;
         if (filter === 'past' && t.end_date >= today) return false;
@@ -58,7 +57,6 @@ document.addEventListener('DOMContentLoaded', function() {
 
         var allTrips = JSON.parse(localStorage.getItem('trips') || '[]');
         var data = {
-            username: window.currentUser,
             title: document.getElementById('tTitle').value,
             destination: document.getElementById('tDestination').value,
             start_date: tStart,
@@ -109,4 +107,6 @@ document.addEventListener('DOMContentLoaded', function() {
         document.getElementById('mainContent').style.display = 'none';
         loadTrips();
     });
+
+    loadTrips();
 });
