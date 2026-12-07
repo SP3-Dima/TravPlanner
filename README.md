@@ -50,13 +50,12 @@ travel-planner/
 
 Скриншоты
 Главный экран:
-https://screenshots/main.png
+screenshots/main.png
 
 Маршрут по дням и бюджет:
-https://screenshots/route.png
+screenshots/route.png
 
-Список вещей:
-https://screenshots/packing.png
+
 
 Ссылки
 Репозиторий GitHub: https://github.com/SP3-Dima/TravPlanner
