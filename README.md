@@ -61,7 +61,7 @@ screenshots/route.png
 Ссылки
 Репозиторий GitHub: https://github.com/SP3-Dima/TravPlanner
 
-Опубликованное приложение: https://SP3-Dima.github.io/tPlanner/
+Опубликованное приложение: https://SP3-Dima.github.io/TravPlanner/
 
 Ограничения
 Данные хранятся локально в браузере (LocalStorage) конкретного устройства, не синхронизируются между устройствами и удаляются при очистке кэша браузера.
